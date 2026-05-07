@@ -1,0 +1,23 @@
+{
+  "scenario": "Hunter Region Accommodation Surge",
+  "description": "Newcastle port disruption triggers upstream accommodation and logistics shock across the Hunter Valley.",
+  "region": "Hunter, NSW, Australia",
+  "jurisdiction": "NSW-Council",
+  "events": [
+    {"node_id": "HUB-NCL",  "event_type": "shock",            "value": 0.8, "source": "port_authority"},
+    {"node_id": "HUB-MAI",  "event_type": "incident",         "value": 0.5, "source": "road_agency"},
+    {"node_id": "DEM-NCL-2","event_type": "booking",          "value": 0.9, "source": "accommodation_system"},
+    {"node_id": "DEM-NCL-5","event_type": "capacity_update",  "value": 0.3, "source": "health_network"},
+    {"node_id": "DEM-EME-1","event_type": "shock",            "value": 0.7, "source": "emergency_services"}
+  ],
+  "allocations": [
+    {"from_node": "HUB-NCL", "to_node": "DEM-EME-1", "resource_type": "emergency_crew", "quantity": 10, "priority": 4},
+    {"from_node": "HUB-MAI", "to_node": "DEM-NCL-5", "resource_type": "medical_beds",   "quantity": 20, "priority": 3},
+    {"from_node": "HUB-NCL", "to_node": "DEM-NCL-2", "resource_type": "accommodation",  "quantity": 50, "priority": 3}
+  ],
+  "routes_to_test": [
+    {"from": "HUB-NCL", "to": "DEM-MUS-3"},
+    {"from": "HUB-NCL", "to": "DEM-EME-2"},
+    {"from": "HUB-SIN", "to": "DEM-NCL-5"}
+  ]
+}

@@ -1,0 +1,10 @@
+version: '3.9'
+services:
+  sovereign:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - PYTHONUNBUFFERED=1
+      - DATA_RESIDENCY=ap-southeast-2
+    restart: unless-stopped

@@ -1,37 +1,47 @@
-# Sovereign Systems Ecosystem
+# BUILT BY M.E.D Studios — Sovereign Systems Ecosystem
 
-**BUILT BY M.E.D Studios**
+> Architecture. Intelligence. Assurance.
+> EPIC is the intelligence tunnel. S.A.G.E is the law above it.
 
-A sovereign, self-governing operational platform composed of five integrated services:
+## Ecosystem Strata
 
-| Service | Port | Role |
-|---|---|---|
-| **EPIC** | 8001 | Data ingestion & intelligence layer |
-| **S.A.G.E** | 8002 | Policy governance engine |
-| **EPIC.OS** | 8003 | Agent orchestration & control plane |
-| **Flow Graph** | 8004 | Network topology & infrastructure mapping |
-| **WORLDVIEW** | 3000 | Unified dashboard & visualisation |
-
-## Architecture
-
-See [`docs/adr/0001-initial-architecture.md`](docs/adr/0001-initial-architecture.md) for the foundational architecture decision record covering framework selection (FastAPI/Pydantic), database strategy, policy evaluation, CI/CD, and governance standards.
+| Stratum | Service | Responsibility |
+|---------|---------|----------------|
+| Governance | S.A.G.E | Policy, jurisdiction, decision types, audit |
+| Intelligence | EPIC | Event fusion, routing, allocation engines |
+| Runtime | EPIC.OS | Mode enforcement, audit chain, infra |
+| Graph | Flow | 50-node pressure + routing graph |
+| Engagement | WORLDVIEW | Operator console, governance console, API gateway |
 
 ## Quick Start
 
-See [`docs/QUICK-START.md`](docs/QUICK-START.md) for full setup, verification, common operations, and troubleshooting.
-
 ```bash
-cd /home/ubuntu/built-by-med-ecosystem
-docker-compose -f docker/docker-compose.yml up -d
+cd prototype
+pip install -r requirements.txt
+python main.py
+# Open http://localhost:8000
 ```
 
-## Stack
+## Structure
 
-- **Runtime:** Python 3 (FastAPI), Node.js
-- **Persistence:** PostgreSQL, Redis, Neo4j
-- **Containerisation:** Docker / Docker Compose
-- **CI:** GitHub Actions
+```
+prototype/
+  main.py            # Single-entry sovereign runtime
+  sage/              # Governance engine
+  epic/              # Intelligence engines
+  epic_os/           # Runtime + audit chain
+  flow/              # Flow graph (50 nodes)
+  worldview/         # Operator console + API
+  data/              # Seed scenario data
+```
+
+## Sovereign Doctrine
+
+- All decisions tagged with type (Determination / Exception / Advisory)
+- All decisions bound to a jurisdiction profile (e.g. NSW-Council)
+- All subsystems carry a certification state (Draft / Operational / Legally-Bound / Deprecated)
+- All state changes recorded in HMAC-SHA256 hash-chained audit ledger
+- Data residency: AU regions only (ap-southeast-2)
 
 ---
-
-© 2026 BUILT BY M.E.D Studios. All rights reserved.
+*BUILT BY M.E.D Studios — ASIC registered April 2026 — Newcastle NSW Australia*
